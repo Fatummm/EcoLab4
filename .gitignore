@@ -1,0 +1,6 @@
+/*/AssemblyFiles/EcoOS/aarch64_gcc_13_2_1/build/
+/MySimpleEcoOS/AssemblyFiles/EcoOS/aarch64_gcc_13_2_1/kernel.elf
+/MySimpleEcoOS/AssemblyFiles/EcoOS/aarch64_gcc_13_2_1/kernel.list
+/MySimpleEcoOS/AssemblyFiles/EcoOS/aarch64_gcc_13_2_1/kernel.map
+.DS_Store
+/qemu.log
