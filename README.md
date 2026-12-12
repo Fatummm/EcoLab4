@@ -30,4 +30,4 @@ make -C MySimpleEcoOS/AssemblyFiles/EcoOS/aarch64_gcc_13_2_1 && \
 - [Менеджер памяти](Eco.MemoryManager1Lab/SourceFiles/CEcoMemoryManager1Lab.c) — инициализация пула, статистика, таблицы интерфейсов.
 - [Проверки ACOM](Eco.MemoryManager1Lab/UnitTestFiles/ACOMTest.c) используют публичные интерфейсы SDK.
 - [UnitTest](Eco.MemoryManager1Lab/UnitTestFiles/FibonacciTest.c) и [EcoMain](MySimpleEcoOS/SourceFiles/MySimpleEcoOS.c) — примеры через интерфейсы Eco и подключение к шине.
-- [Собранная библиотека](Eco.MemoryManager1Lab/BuildFiles/EcoOS/arm64-v8a/StaticRelease/), [образ ядра](MySimpleEcoOS/AssemblyFiles/EcoOS/aarch64_gcc_13_2_1/kernel8.img) и [отчёт Word](report/EcoLab4.docx).
+- [Собранная библиотека](Eco.MemoryManager1Lab/BuildFiles/EcoOS/arm64-v8a/StaticRelease/), [образ ядра](MySimpleEcoOS/AssemblyFiles/EcoOS/aarch64_gcc_13_2_1/kernel8.img) и [отчёт Word](EcoLab4.docx).
