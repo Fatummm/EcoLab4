@@ -13,7 +13,6 @@
 
 extern byte_t __heap_start__[], __heap_end__[];
 
-/* Как в SetScreenResolution из MySimpleEcoOS: задаём оба размера до создания VFB. */
 static bool_t setScreenResolution(IEcoInterfaceBus1* bus, uint32_t width, uint32_t height) {
     IEcoIPCCMailbox1* mailbox = 0;
     uint32_t reply[5] = {0};
@@ -63,7 +62,6 @@ static void screenWrite(IEcoVBIOS1Video* video, uint8_t column, uint8_t row, uin
     video->pVTbl->WriteString(video, 0, 0, column, row, color, text, length);
 }
 
-/* Клиент обращается к менеджеру, почтовому ящику и экрану через интерфейсы Eco. */
 int16_t EcoMain(IEcoUnknown* pIUnk) {
     IEcoInterfaceBus1* bus = 0;
     IEcoInterfaceBus1MemExt* ext = 0;
